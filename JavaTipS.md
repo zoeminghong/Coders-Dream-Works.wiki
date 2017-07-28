@@ -17,3 +17,15 @@ public interface DewDao<E> {
 public static <E> E getE(Page<E>page){}
 ```
 以上的格式是不存在的，因为E是要在对象层级才会被指定，在类的层级是无法进行指定的
+
+### 使用正则表达式获取匹配的内容
+```java
+String str="2012-08-12 2012-12 abcde 2012-08-23 ";  
+String regex = "\\d{4}[ /-]{1}\\d{2}([ /-]{1}\\d{2})?"; //正则表达式  
+Pattern pattern = Pattern.compile(regex);   
+Matcher m = pattern.matcher(str);  
+List<String> matchRegexList = new ArrayList<String>();  
+while(m.find()){  
+    matchRegexList.add(m.group());  
+}  
+```

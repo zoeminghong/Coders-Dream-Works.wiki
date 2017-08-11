@@ -29,3 +29,6 @@ while(m.find()){
     matchRegexList.add(m.group());  
 }  
 ```
+
+### 获取所有注解
+`ClassUtils.getAllInterfaces(handler);`

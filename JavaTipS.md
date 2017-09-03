@@ -32,3 +32,8 @@ while(m.find()){
 
 ### 获取所有注解
 `ClassUtils.getAllInterfaces(handler);`
+
+### &运算
+与运算，基于二进制运算，a、b都为1的时候，才为1
+`System.out.println(Math.abs(sql.hashCode() & 0x7fffffff));`
+很好的防止了int为负数时，abs值范围超过32位的问题

@@ -37,3 +37,7 @@ while(m.find()){
 与运算，基于二进制运算，a、b都为1的时候，才为1
 `System.out.println(Math.abs(sql.hashCode() & 0x7fffffff));`
 很好的防止了int为负数时，abs值范围超过32位的问题
+
+### @PathVariable
+参数为空字符串=》路径就存在错误了  可以忽视考虑
+NULL=》为“NULL”字符串 字符串是合理的，可以忽视

@@ -1,5 +1,3 @@
-## Babel
-
 使用ES6语法，必须安装
 
 ```javascript
